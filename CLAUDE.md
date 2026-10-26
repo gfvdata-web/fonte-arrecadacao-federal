@@ -11,4 +11,4 @@ Contexto, regras e mapa do projeto: [CONTEXTO.md](CONTEXTO.md) (ler antes de mex
 
 Deploy: automático no push para `main` (`.github/workflows/deploy.yml` → `wrangler deploy` do Worker
 de estáticos `arrecadacao-federal`, secret `CLOUDFLARE_API_TOKEN` → https://arrecadacaofederal.gfvdata.com/).
-Nada a rodar à mão; depois do push, conferir o site no ar (agente `site-checker`).
+Nada a rodar à mão; depois do push, conferir o site no ar (`~/.claude/bin/site-check.sh`).
